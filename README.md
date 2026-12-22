@@ -1,5 +1,7 @@
 # Building Extraction from Remote Sensing Imagery under Adverse Weather: Benchmark and Baseline
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This is the official implementation of the paper:<br/>
 > **Building Extraction from Remote Sensing Imagery under Adverse Weather: Benchmark and Baseline**
 >
